@@ -137,12 +137,12 @@ lowest weight. All judgments are subjective. [TODO: cite supporting studies]
 2. `Con("mask_all" == 1, "suit_raw")` -> `suit_final` (excluded land is NoData).
 3. Reclassify into 4 classes with equal intervals -> `suit_class`.
 
-| Class | Score range | Class | Label |
-|---|---|---|---|
-| 1 | 0,363313 - 0,516807 | 1 | Low | 
-| 2 | 0,516807 - 0,670301 | 2 | Moderate |
-| 3 | 0,670301 - 0,823795 | 3 | High |
-| 4 | 0,823795 - 0,977289 | 4 | Very high |
+| Class | Score range | Label |
+|---|---|---|
+| 1 | 0,363313 - 0,516807 | Low | 
+| 2 | 0,516807 - 0,670301 | Moderate |
+| 3 | 0,670301 - 0,823795 | High |
+| 4 | 0,823795 - 0,977289 | Very high |
 
 Statistics of `suit_final`: **min** 0,363313, **max** 0,977289, **mean** 0,754903, SD	0,099891. 
 
