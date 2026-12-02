@@ -55,10 +55,10 @@ Full methodological details are documented in [methods.md](methods.md) and `ahp/
 
 *[TODO: fill in once results are final. Suggested structure:]*
 
-* **Excluded area:** `XXXXXXX%` of the municipality is excluded by constraints (from `mask_all`).
-* **Suitable area:** Of the remaining land, `XXXXXXX%` falls in the *High* and *Very High* suitability classes.
+* **Excluded area:** 9,3610% of the municipality is excluded by constraints (from `mask_all`).
+* **Suitable area:** Of the remaining land, 78,4057% falls in the *High* and *Very High* suitability classes.
 * **Spatial pattern:** High-suitability land follows the existing grid (a corridor pattern), because grid distance carries the largest weights.
-* **Validation:** *[Validation result against existing solar plants, with sample size.]*
+* **Validation:** Validation against 15 existing solar plants points showed that all 15 fall in the high or very high classes before constraints, though 6 fall on land excluded by the land cover mask, probably because SANLC classifies solar plants as built-up or disturbed land.
 
 
 ---
