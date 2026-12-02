@@ -148,24 +148,60 @@ Statistics of `suit_final`: **min** 0,363313, **max** 0,977289, **mean** 0,75490
 
 ## 7. Results tables
 
+Table A: Area share per class without constraints
+
+  | Class | Label | Area_ha | %_Municipality |
+| :--- | :--- | :--- | :--- |
+| 1 | Low | 14277,77563 | 0,525526441 |
+| 2 | Moderate | 358609,3527 | 13,19944379 |
+| 3 | High | 1471671,305 | 54,16825448 |
+| 4 | Very High | 872293,5666 | 32,10677529 |
+| **Total** | | **2716852** | |
+
+Table B: Area share per class with constraints
+
+| Class | Label | Area_ha | %_Municipality |
+| :--- | :--- | :--- | :--- |
+| 0 | Constraint | 254324,5229 | 9,361000265 |
+| 1 | Low | 13445,67273 | 0,494898976 |
+| 2 | Moderate | 318914,0206 | 11,7383656 |
+| 3 | High | 1314512,378 | 48,38365791 |
+| 4 | Very High | 815655,4061 | 30,02207725 |
+| **Total** | | **2716852** | |
+
+
+
+
 Area per class: see `outputs/tables/suitability_area.csv`. Percentages are
 given both as a share of the municipality and of the land left after constraints.
 
 
 ## 8. Validation
 
-[TODO: number of operating solar plants used, source, how locations were
-verified, share in classes 3 and 4, mean score versus municipal mean]
+| Measure | Plants | Whole municipality (allowed land) |
+| :--- | :--- | :--- |
+| Number | 15 points | 2,374,495.83 ha |
+| In classes 3 and 4 before constraints | 100% (15 of 15) | 86.28% |
+| In classes 3 and 4 after constraints (all points) | 60% (9 of 15) | 78.41% |
+| In classes 3 and 4 (allowed points only) | 100% (9 of 9) | 87.40% |
+| In excluded land (class 0) | 40% (6 of 15) | 9.34% |
+
+Fifteen sample solar plants within Kai !Garib (OpenStreetMap (Overpass Turbo),
+verified against satellite imagery) were overlaid on the suitability map.
+Before constraints, all 15 fell in the high or very high classes. After constraints, 9 points (60%) fell in
+classes 3 and 4 and 6 (40%) fell on excluded land, all removed by the land
+cover mask alone, which probably reflects solar plants being classified as
+built-up or disturbed land in SANLC. Some of the points are
+spatially clustered, so the effective sample size is 30 plants. This
+supports the model but does not prove it, and plants are connected to the
+grid, which partly overlaps with the grid factors in the model.
 
 ## 9. Scope decisions
 
 - Patch analysis was omitted because high-suitability land forms continuous
   corridors along the grid, so separate candidate sites could not be defended
   without arbitrary tuning.
-- No settlement buffer was applied.
-- Roads, rivers beyond the water dataset, biodiversity layers and REDZ
-  boundaries were not used, to keep the model lean.
-EOF
+
 
 # 10. References
 
