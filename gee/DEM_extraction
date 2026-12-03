@@ -1,0 +1,9 @@
+var muni = ee.FeatureCollection('projects/white-setting-5111116-q7/assets/Kai_Garib'); //your own boundary path (Table ID)
+var geom = muni.geometry();
+var dem = ee.ImageCollection('COPERNICUS/DEM/GLO30')
+            .select('DEM').mosaic().clip(geom);
+Export.image.toDrive({
+  image: dem, description: 'dem_30m',
+  region: geom.bounds(), crs: 'EPSG:32734', scale: 30,
+  maxPixels: 1e10, fileFormat: 'GeoTIFF'
+});
