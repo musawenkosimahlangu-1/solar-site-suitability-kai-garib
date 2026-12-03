@@ -53,7 +53,6 @@ Full methodological details are documented in [methods.md](methods.md) and `ahp/
 
 ## Key Findings
 
-*[TODO: fill in once results are final. Suggested structure:]*
 
 * **Excluded area:** 9,3610% of the municipality is excluded by constraints (from `mask_all`).
 * **Suitable area:** Of the remaining land, 78,4057% falls in the *High* and *Very High* suitability classes.
