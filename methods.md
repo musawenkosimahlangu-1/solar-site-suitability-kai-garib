@@ -172,8 +172,7 @@ Table B: Area share per class with constraints
 
 
 
-Area per class: see `outputs/tables/suitability_area.csv`. Percentages are
-given both as a share of the municipality and of the land left after constraints.
+Percentages are given both as a share of the municipality and of the land left after constraints.
 
 
 ## 8. Validation
