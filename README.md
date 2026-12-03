@@ -72,11 +72,15 @@ Full methodological details are documented in [methods.md](methods.md) and `ahp/
 ### Exclusion Constraints
 ![Constraints](outputs/maps/02_constraints.jpg)
 
+### Factors
+![Factors](outputs/maps/03_factors.jpg)
+
 ### Final Suitability(without constraints)
 ![Final suitability(without constraints)](<outputs/maps/04_suitability(without_constraints).jpg>) 
 
 ### Final Suitability(with constraints)
 ![Final suitability(with constraints)](<outputs/maps/05_suitability(with constraints).jpg>) 
+
 
 
 ---
