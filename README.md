@@ -22,6 +22,10 @@ This project identifies suitable land for utility-scale solar photovoltaic (PV) 
 * **Analysis grid:** 30 m
 * **Coordinate Reference System:** EPSG:32734 / WGS 84 UTM zone 34S
 
+![Study area: Kai !Garib Local Municipality, Northern Cape Province, South Africa](outputs/maps/01_study_area_1.jpg)
+
+
+
 ---
 
 ## Approach
@@ -64,15 +68,16 @@ Full methodological details are documented in [methods.md](methods.md) and `ahp/
 
 ## Maps
 
-*[TODO: add images from `docs/images/` or `outputs/maps/` and uncomment the lines below]*
 
-<!-- 
 ### Exclusion Constraints
-![Constraints](outputs/maps/constraints.png)
+![Constraints](outputs/maps/02_constraints.jpg)
 
-### Final Suitability
-![Final suitability](outputs/maps/suitability.png) 
--->
+### Final Suitability(without constraints)
+![Final suitability(without constraints)](<outputs/maps/04_suitability(without_constraints).jpg>) 
+
+### Final Suitability(with constraints)
+![Final suitability(with constraints)](<outputs/maps/05_suitability(with constraints).jpg>) 
+
 
 ---
 
@@ -83,9 +88,8 @@ Full methodological details are documented in [methods.md](methods.md) and `ahp/
 | `methods.md` | Every tool, parameter, threshold, and formula |
 | `data_sources.md` | Source, version, date, and licence of each dataset |
 | `limitations.md` | Assumptions and known weaknesses |
-| `ahp/` | Excel workbook with the AHP matrix, weights, and scenarios |
-| `outputs/` | Final maps (PNG) and result tables (CSV) |
-| `docs/images/` | Images used in this README |
+| `outputs/ahp/` | Excel workbook with the AHP matrix, weights, and scenarios |
+| `outputs/maps/` | Final maps (JPEG)  |
 
 > Raw data and ArcGIS Pro project files are not committed due to file size and licensing restrictions. See [data_sources.md](data_sources.md) for download instructions.
 
