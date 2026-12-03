@@ -202,7 +202,7 @@ grid, which partly overlaps with the grid factors in the model.
   without arbitrary tuning.
 
 
-# 10. References
+## 10. References
 
 Van der Merwe, W. and Brent, A.C., 2020. Evaluating the energy potential of solar PV located on mining properties in the Northern Cape province of South Africa. Sustainability, 12(14), p.5857.
 
