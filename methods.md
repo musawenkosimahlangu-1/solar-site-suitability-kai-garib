@@ -106,7 +106,7 @@ Scores are expert-judgment assumptions.[TODO: cite supporting studies]
 
 ## 5. AHP weighting
 
-Pairwise comparison on Saaty's 1 to 9 scale (workbook: `ahp/ahp_weights.xlsx`).
+Pairwise comparison on Saaty's 1 to 9 scale (workbook: ahp/ahp_weights.xlsx).
 
 | | Lines | Subs | Slope | Land cover | Solar |
 |---|---|---|---|---|---|
