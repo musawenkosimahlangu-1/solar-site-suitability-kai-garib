@@ -102,7 +102,7 @@ edge cells could see features outside the boundary), then clipped.
 | Grassland | 0.7 |
 | Excluded classes | 0 |
 
-Scores are expert-judgment assumptions.[TODO: cite supporting studies]
+Scores are expert-judgment assumptions.
 
 ## 5. AHP weighting
 
@@ -129,7 +129,7 @@ lambda max = 5,017282354, CI = 0,004320589, RI = 1.12 (n = 5), **CR = 0,00385766
 Reasoning: grid connection is usually the main driver of plant location. Slope
 still affects grading cost within the allowed range. Solar resource varies
 little within one municipality, so it separates sites weakly and gets the
-lowest weight. All judgments are subjective. [TODO: cite supporting studies]
+lowest weight. All judgments are subjective.
 
 ## 6. Overlay and classification
 
@@ -168,7 +168,6 @@ Table B: Area share per class with constraints
 | 3 | High | 1314512,378 | 48,38365791 |
 | 4 | Very High | 815655,4061 | 30,02207725 |
 | **Total** | | **2716852** | |
-
 
 
 
